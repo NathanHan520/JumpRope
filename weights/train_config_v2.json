@@ -1,0 +1,10 @@
+{
+  "hidden_dim": 128,
+  "num_layers": 2,
+  "dropout": 0.3,
+  "lr": 0.001,
+  "focal_gamma": 1.5,
+  "epochs": 80,
+  "best_val_acc": 1.0,
+  "test_acc": 0.9245283018867925
+}

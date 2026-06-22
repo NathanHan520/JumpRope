@@ -1,0 +1,5 @@
+{
+  "agg_threshold": 0.5,
+  "val_acc": 0.9528301886792453,
+  "feature_dim": 63
+}
